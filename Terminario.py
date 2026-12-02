@@ -221,7 +221,7 @@ def main_store(dataplayer, items):
                             
 def start(dataplayer,items):
 
-    os.system("cls")
+    os.system("clear")
 
     position = 0
     brand0 = "*"
@@ -230,9 +230,6 @@ def start(dataplayer,items):
     brand3 = ""
     brands = [brand0, brand1, brand2, brand3]
     
-    read_key_m = True
-
-    listener = keyboard.Listener(on_press=)
     while True:        
         
         for index, brand in enumerate(brands):

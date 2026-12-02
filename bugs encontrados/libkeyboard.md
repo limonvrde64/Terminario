@@ -1,0 +1,2 @@
+la libreria keyboard hace de que el hilo principal se quede escuchando los eventos del teclado y debido a eso
+los inputs son omitidos, provocando que no se pueda guardar la partida o cargar una ya guardada
