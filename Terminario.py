@@ -268,7 +268,7 @@ def start(dataplayer,items):
 
         elif action == "enter" and position == 3:
             loadgame()
-            #como el programa va a usar los archivos de partidas guardadas por el jugador
+            
 start(dataplayer=dataplayer, items=items)
 
 
